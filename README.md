@@ -1,0 +1,2 @@
+# SampleWebpageProject
+TypeScripts, ReactでシンプルなWebPageを作り、GithubPageにデプロイするテスト。AIのみで自走してデプロイ可能なのか、どういうフローで作業するのかを把握するテスト。
